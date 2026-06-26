@@ -1,0 +1,6 @@
+interface:
+  display_name: "Personal Achievement Wiki"
+  short_description: "Maintain evidence-linked achievement wikis."
+  default_prompt: "Use $personal-achievement-wiki to create or update a Markdown achievement wiki from my evidence folder."
+policy:
+  allow_implicit_invocation: true
